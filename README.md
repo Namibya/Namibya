@@ -20,10 +20,10 @@
 ## 🌐 Contato
 
 <p align="left">
-  <a href="mailto:SEU-EMAIL-AQUI@gmail.com">
+  <a href="mailto:Namibya.brito@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/Namibya-brito" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
@@ -56,11 +56,11 @@
 
 <div align="center">
   <img 
-    src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&hide_title=true&show_icons=true&count_private=true&hide=issues&bg_color=000000&title_color=9D4EDD&text_color=FFFFFF&icon_color=9D4EDD&border_color=36123c&border_radius=6" 
+    src="https://github-readme-stats.vercel.app/api?username=Namibya&hide_title=true&show_icons=true&count_private=true&hide=issues&bg_color=000000&title_color=9D4EDD&text_color=FFFFFF&icon_color=9D4EDD&border_color=36123c&border_radius=6" 
     height="165"
   />
   <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=4&bg_color=000000&title_color=9D4EDD&text_color=8B8B8B&border_color=561760&border_radius=6" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Namibya&layout=compact&langs_count=4&bg_color=000000&title_color=9D4EDD&text_color=8B8B8B&border_color=561760&border_radius=6" 
     height="165"
   />
 </div>
@@ -68,9 +68,9 @@
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Namibya/Namibya/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Namibya/Namibya/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Namibya/Namibya/output/github-contribution-grid-snake.svg" />
 </picture>
 
 <!--
